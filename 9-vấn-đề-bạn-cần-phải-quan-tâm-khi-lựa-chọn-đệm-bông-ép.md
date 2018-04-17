@@ -1,6 +1,7 @@
 Để có thể sở hữu cho mình một chiếc đệm bông ép cao cấp như ý  muốn, giúp đảm bảo cho giấc ngủ ngon lành của bạn thì bạn không nên bỏ qua 9 tiêu chí khi lựa chọn mua đệm bông ép sau đây.
 
 ![9 dieu ban nen quan tam khi chon dem bong ep](https://sv1.uphinhnhanh.com/images/2018/04/17/9-van-de-ban-can-quan-tam-khi-lua-chon-dem-bong-ep-2.jpg)
+
 **1. Lựa chọn nhà sản xuất có uy tín**
 Đây là điều đầu tiên mà bạn nên nghĩ đến, để tránh việc bạn phải tốn quá nhiều thời gian tìm hiểu xem nên mùa đệm của hãng nào, địa chỉ nào, có tốt không, và chế độ của họ như thế nào? Bạn nên lựa chọn 1 địa chỉ có thương hiệu, khách hàng phản hồi tốt, và uy tín lâu năm.
 Xem thêm:>>>[Nên chọn mua đệm lò xo hay đệm cao su hay đệm cao su tốt hơn?](https://www.linkedin.com/pulse/nen-chon-mua-dem-lo-xo-hay-cao-su-tot-hon-sy-nguyen/)
